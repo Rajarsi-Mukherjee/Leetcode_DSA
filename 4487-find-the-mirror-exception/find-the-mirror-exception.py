@@ -1,8 +1,8 @@
 class Solution:
     def findMirrorException(self, nums: list[int]) -> int:
-        s=set()
-        for i in range(len(nums)):
-            s.add(nums[i])
+        s=set(nums)
+        # for i in range(len(nums)):
+        #     s.add(nums[i])
         for i in range(len(nums)):
             num=nums[i]
             rev=0
